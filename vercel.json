@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/love-proposal-v2/$1" }
+  ]
+}

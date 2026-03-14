@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>A Letter For You 💌</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="stylesheet" href="../css/animations.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-letter">
+  <div class="hearts-bg" id="heartsBg"></div>
+  <nav class="love-nav">
+    <a href="../index.html" class="nav-link">💌 Home</a>
+    <a href="reasons.html" class="nav-link">💛 Reasons</a>
+    <a href="memories.html" class="nav-link">📸 Memories</a>
+    <a href="letter.html" class="nav-link active">💌 Letter</a>
+    <a href="proposal.html" class="nav-link">💍 Question</a>
+  </nav>
+  <div class="page-wrapper">
+    <div class="page-header reveal">
+      <p class="section-label">Written from the heart</p>
+      <h1 class="section-title">A Letter For You 💌</h1>
+    </div>
+    <div class="letter-paper reveal">
+      <div class="letter-lines"></div>
+      <div class="letter-content">
+        <p class="letter-date" id="letterDate"></p>
+        <p class="letter-salutation">Dear Shilpa ,</p>
+        <div class="letter-body" id="letterBody"></div>
+        <p class="letter-sign">With all my love,<br/><em>Your special one </em> 💕</p>
+      </div>
+    </div>
+    <div class="page-nav-cta" id="letterCta" style="opacity:0;transition:opacity 1s;">
+      <a href="proposal.html" class="btn-next btn-glow">The Big Question 💍</a>
+    </div>
+  </div>
+  <script src="../js/hearts.js"></script>
+  <script src="../js/letter.js"></script>
+</body>
+</html>

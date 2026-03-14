@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Big Question 💍</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="stylesheet" href="../css/animations.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-proposal">
+
+  <canvas id="confettiCanvas"></canvas>
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <nav class="love-nav">
+    <a href="../index.html" class="nav-link">💌 Home</a>
+    <a href="reasons.html" class="nav-link">💛 Reasons</a>
+    <a href="memories.html" class="nav-link">📸 Memories</a>
+    <a href="letter.html" class="nav-link">💌 Letter</a>
+    <a href="proposal.html" class="nav-link active">💍 Question</a>
+  </nav>
+
+  <!-- Proposal Screen -->
+  <div class="proposal-screen" id="proposalScreen">
+    <div class="ring-animation">💍</div>
+    <h1 class="proposal-question" id="proposalQuestion">
+      Will you be my<br/>Girlfriend? 🥺
+    </h1>
+    <p class="proposal-sub">I promise I'll make you smile every single day 💕</p>
+    <div class="proposal-btns" id="proposalBtns">
+      <button class="btn-yes-big" id="yesBtn" onclick="sayYes()">Yes! 💖</button>
+    </div>
+    <p class="no-hint" id="noHint">Touch the No button... if you can 😏</p>
+  </div>
+
+  <!-- No button — positioned fixed, placed by JS -->
+  <button class="btn-no-mobile" id="noBtn">No 😒</button>
+
+  <!-- Yes Screen -->
+  <div class="yes-screen hidden" id="yesScreen">
+    <div class="yes-emoji">🎉💖🥳</div>
+    <h1 class="yes-title">SHE SAID YES!! 💕</h1>
+    <p class="yes-msg">You just made me the happiest person alive!</p>
+    <p class="yes-sub">I promise to love you every single day 🌹</p>
+    <img src="https://media.giphy.com/media/l0MYJnJQ4EiYLxvQ4/giphy.gif" class="yes-gif" alt="celebrate"/>
+    <a href="../index.html" class="btn-next" style="margin-top:1.5rem;">Back to the start 🌸</a>
+  </div>
+
+  <script src="../js/hearts.js"></script>
+  <script src="../js/proposal.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Something Special For You 💌</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-intro">
+
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- Intro / Envelope Screen -->
+  <div class="intro-screen" id="introScreen">
+    <div class="envelope" id="envelope">
+      <div class="envelope-body">
+        <div class="envelope-flap"></div>
+        <div class="envelope-letter">💌</div>
+      </div>
+    </div>
+    <h2 class="intro-sub">You have a special message...</h2>
+    <button class="btn-open" id="openBtn" onclick="openEnvelope()">Open 💖</button>
+  </div>
+
+  <!-- Main Hero (hidden until envelope opens) -->
+  <div class="main-content hidden" id="mainContent">
+    <div class="hero-section">
+      <div class="petals-container" id="petals"></div>
+      <p class="hero-label">A little something for</p>
+      <h1 class="hero-name">
+        <span class="name-letter" style="--i:0">Y</span><span class="name-letter" style="--i:1">o</span><span class="name-letter" style="--i:2">u</span>&nbsp;<span class="name-letter" style="--i:3">💕</span>
+      </h1>
+      <p class="hero-tagline">Scroll down to find out why you're so special to me...</p>
+      <div class="scroll-hint">↓</div>
+    </div>
+
+    <div class="cta-section" id="ctaSection">
+      <p class="cta-text">Ready to see why I love you? 🥺</p>
+      <a href="pages/reasons.html" class="btn-next">Let's Go 💕</a>
+    </div>
+  </div>
+
+  <!-- Nav (hidden until envelope opens) -->
+  <nav class="love-nav hidden" id="loveNav">
+    <a href="index.html" class="nav-link active">💌 Home</a>
+    <a href="pages/reasons.html" class="nav-link">💛 Reasons</a>
+    <a href="pages/memories.html" class="nav-link">📸 Memories</a>
+    <a href="pages/letter.html" class="nav-link">💌 Letter</a>
+    <a href="pages/proposal.html" class="nav-link">💍 Question</a>
+  </nav>
+
+  <script src="js/hearts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
